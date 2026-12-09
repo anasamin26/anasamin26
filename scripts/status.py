@@ -12,11 +12,11 @@ NOW_LINES = [
     "arguing with a YAML file",
     "writing evals for the evals",
     "making an MCP server a little less chatty",
-    "deleting code, the best feature this week",
+    "waiting on a slow eval run",
     "rubber-ducking with an LLM that talks back",
     "turning a flaky prompt into a boring one",
     "adding one more approval step, just in case",
-    "naming things, still the hardest part",
+    "reading Claude's thinking blocks like tea leaves",
     "shipping a small fix nobody will notice",
     "giving an agent a tool and watching what it does",
 ]
