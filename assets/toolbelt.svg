@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Toolbelt. Agents: LangGraph, Claude Agent SDK, MCP, RAG, pgvector, vLLM. Backend: Python, Go, FastAPI, Gin, Java, Spring Boot. Frontend: TypeScript, React, Next.js, Tailwind. Infra: AWS, GCP, Docker, Kubernetes, Terraform, Postgres, Redis, Kafka.">
+  <style>
+    .bg{fill:#0d1117}
+    .frame{fill:none;stroke:#30363d;stroke-width:1.5}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .dim{fill:#6e7681;font-size:13px}
+    .h{font-size:13px;letter-spacing:2px;font-weight:700}
+    .i{fill:#c9d1d9;font-size:15px}
+    .col{animation:up .5s ease backwards}
+    .c1{animation-delay:.2s}.c2{animation-delay:.5s}.c3{animation-delay:.8s}.c4{animation-delay:1.1s}
+    @keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  </style>
+  <rect class="bg" width="900" height="250" rx="14"/>
+  <rect class="frame" x="1" y="1" width="898" height="248" rx="14"/>
+  <text x="40" y="38" class="mono dim">toolbelt.yaml</text>
+  <line x1="0" y1="54" x2="900" y2="54" stroke="#21262d"/>
+  <g class="mono">
+    <g class="col c1">
+      <rect x="40" y="76" width="4" height="150" fill="#d2a8ff"/>
+      <text x="56" y="90" class="h" fill="#d2a8ff">AGENTS</text>
+      <text x="56" y="118" class="i">LangGraph</text><text x="56" y="140" class="i">Claude Agent SDK</text>
+      <text x="56" y="162" class="i">MCP</text><text x="56" y="184" class="i">RAG · pgvector</text><text x="56" y="206" class="i">vLLM</text>
+    </g>
+    <g class="col c2">
+      <rect x="250" y="76" width="4" height="150" fill="#7ee787"/>
+      <text x="266" y="90" class="h" fill="#7ee787">BACKEND</text>
+      <text x="266" y="118" class="i">Python · FastAPI</text><text x="266" y="140" class="i">Go · Gin</text>
+      <text x="266" y="162" class="i">Java · Spring Boot</text><text x="266" y="184" class="i">REST · gRPC</text><text x="266" y="206" class="i">SQL</text>
+    </g>
+    <g class="col c3">
+      <rect x="460" y="76" width="4" height="150" fill="#79c0ff"/>
+      <text x="476" y="90" class="h" fill="#79c0ff">FRONTEND</text>
+      <text x="476" y="118" class="i">TypeScript</text><text x="476" y="140" class="i">React</text>
+      <text x="476" y="162" class="i">Next.js</text><text x="476" y="184" class="i">Tailwind</text>
+    </g>
+    <g class="col c4">
+      <rect x="670" y="76" width="4" height="150" fill="#ffa657"/>
+      <text x="686" y="90" class="h" fill="#ffa657">INFRA</text>
+      <text x="686" y="118" class="i">AWS · GCP</text><text x="686" y="140" class="i">Docker · K8s</text>
+      <text x="686" y="162" class="i">Terraform</text><text x="686" y="184" class="i">Postgres · Redis</text><text x="686" y="206" class="i">Kafka</text>
+    </g>
+  </g>
+</svg>
