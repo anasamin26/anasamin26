@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="Muhammad Anas. Builds AI agents, MCP servers, RAG and evals. Lahore.">
+  <style>
+    .bg{fill:#0d1117}
+    .frame{fill:none;stroke:#30363d;stroke-width:1.5}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .dim{fill:#6e7681;font-size:13px}
+    .name{fill:#e6edf3;font-size:54px;font-weight:700;letter-spacing:6px}
+    .sub{fill:#8b949e;font-size:15px}
+    .k{fill:#7ee787;font-size:15px}
+    .v{fill:#c9d1d9;font-size:15px}
+    .p{fill:#ff7b72;font-size:15px}
+    .ok{fill:#7ee787}
+    .line{animation:in .4s ease backwards}
+    .l1{animation-delay:.3s}.l2{animation-delay:1.0s}.l3{animation-delay:1.7s}
+    .l4{animation-delay:2.4s}.l5{animation-delay:3.1s}.l6{animation-delay:3.8s}
+    @keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+    .cursor{animation:blink 1s steps(1) infinite}
+    @keyframes blink{0%{opacity:1}50%{opacity:0}}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+  </style>
+  <rect class="bg" width="900" height="380" rx="14"/>
+  <rect class="frame" x="1" y="1" width="898" height="378" rx="14"/>
+  <circle cx="26" cy="24" r="6" fill="#ff5f57"/><circle cx="46" cy="24" r="6" fill="#febc2e"/><circle cx="66" cy="24" r="6" fill="#28c840"/>
+  <text x="450" y="29" text-anchor="middle" class="mono dim">anasamin26 / session.log</text>
+  <g class="mono">
+    <circle cx="790" cy="24" r="4" class="ok pulse"/>
+    <text x="802" y="29" class="dim">running</text>
+  </g>
+  <line x1="0" y1="46" x2="900" y2="46" stroke="#21262d"/>
+
+  <text x="40" y="118" class="mono name">MUHAMMAD ANAS</text>
+  <text x="42" y="148" class="mono sub">AI engineer · Lahore · builds agents that do real work</text>
+
+  <g class="mono">
+    <text x="40" y="198" class="line l1"><tspan class="p">$</tspan><tspan class="v" x="58">spawn agent --name anas</tspan></text>
+    <text x="40" y="226" class="line l2"><tspan class="k" x="64">plan</tspan><tspan class="v" x="150">give the model good tools, then get out of the way</tspan></text>
+    <text x="40" y="254" class="line l3"><tspan class="k" x="64">tools</tspan><tspan class="v" x="150">mcp.connect(*)  # if it has an API, it's a tool</tspan></text>
+    <text x="40" y="282" class="line l4"><tspan class="k" x="64">guard</tspan><tspan class="v" x="150">a human approves the risky calls</tspan></text>
+    <text x="40" y="310" class="line l5"><tspan class="k" x="64">eval</tspan><tspan class="v" x="150">llm-as-judge: "ship it"</tspan></text>
+    <text x="40" y="338" class="line l6"><tspan class="k" x="64">trace</tspan><tspan class="v" x="150">every step logged, so 3am bugs have a paper trail</tspan></text>
+    <rect x="40" y="350" width="10" height="16" fill="#c9d1d9" class="cursor"/>
+  </g>
+</svg>
