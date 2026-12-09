@@ -30,7 +30,7 @@
   <line x1="0" y1="46" x2="900" y2="46" stroke="#21262d"/>
 
   <text x="40" y="118" class="mono name">MUHAMMAD ANAS</text>
-  <text x="42" y="148" class="mono sub">AI engineer · Lahore · builds agents that do real work</text>
+  <text x="42" y="148" class="mono sub">AI engineer · builds agents that do real work</text>
 
   <g class="mono">
     <text x="40" y="198" class="line l1"><tspan class="p">$</tspan><tspan class="v" x="58">spawn agent --name anas</tspan></text>
