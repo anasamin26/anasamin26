@@ -2,7 +2,7 @@
 
 Hey, I'm Anas.
 
-I build the plumbing that lets AI agents do real work. That means giving them tools, deciding which calls need a human to say yes, testing them before they ship, and tracing every step so a weird run can be explained the next morning. Most of it is Python and Go, with TypeScript when it needs a face.
+I build the plumbing behind AI agents. Mostly tools, approval steps, evals and tracing, so when an agent does something weird I can find out why. I work in Python and Go, with TypeScript when it needs a face.
 
 Off the clock I keep a vault of half-baked ideas and build small tools for myself, mostly to see if they hold up.
 
