@@ -1,4 +1,4 @@
-<img src="assets/session.svg" width="100%" alt="Muhammad Anas. AI engineer in Lahore who builds agents that do real work: tools over MCP, human approval for risky calls, LLM-as-judge evals and full tracing.">
+<img src="assets/session.svg" width="100%" alt="Muhammad Anas. AI engineer who builds agents that do real work: tools over MCP, human approval for risky calls, LLM-as-judge evals and full tracing.">
 
 Hey, I'm Anas.
 
