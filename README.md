@@ -1,24 +1,13 @@
-I'm an AI engineer with 4+ years of experience building production software and 2 years shipping LLM applications. Based in Lahore, Pakistan.
+<img src="assets/session.svg" width="100%" alt="Muhammad Anas. AI engineer in Lahore who builds agents that do real work: tools over MCP, human approval for risky calls, LLM-as-judge evals and full tracing.">
 
-## Current work
+Hey, I'm Anas.
 
-I'm a Software Engineer II on the AI platform team at Careem. I was a founding engineer on its internal AI agent platform, built from zero to one, with 180+ features across 20+ services. The code is in private company repos.
+I build the plumbing that lets AI agents do real work. That means giving them tools, deciding which calls need a human to say yes, testing them before they ship, and tracing every step so a weird run can be explained the next morning. Most of it is Python and Go, with TypeScript when it needs a face.
 
-- Led the Claude Agent SDK and Cursor SDK integrations and co-authored the LangGraph engine
-- Built LLM evaluation and fine-tuned agent models with LoRA and QLoRA
-- Built an in-house tracing system that replaced LangSmith: ~100K traces a day, ~80% lower cost, 45% faster debugging
-- Exposed the platform as an OAuth-secured MCP server for Claude, ChatGPT and other clients, lifting internal adoption 60%
+Off the clock I keep a vault of half-baked ideas and build small tools for myself, mostly to see if they hold up.
 
-## Earlier work
+<img src="assets/status.svg" width="100%" alt="Live status card, refreshed daily: how long I've been shipping code and what I'm currently up to.">
 
-At Nakisa in 2025 I worked on generative AI for lease accounting and helped take a RAG assistant to general release. At i2c I built card transaction services for 100K+ concurrent users, and at Kendis I built Spring Boot and Kafka systems with 99.95% reliability.
+<img src="assets/toolbelt.svg" width="100%" alt="Toolbelt. Agents: LangGraph, Claude Agent SDK, MCP, RAG, pgvector, vLLM. Backend: Python, FastAPI, Go, Gin, Java, Spring Boot. Frontend: TypeScript, React, Next.js, Tailwind. Infra: AWS, GCP, Docker, Kubernetes, Terraform, Postgres, Redis, Kafka.">
 
-## Stack
-
-- Languages: Python, Go, TypeScript, Java, SQL
-- AI: LangGraph, LangChain, Claude Agent SDK, MCP, RAG, pgvector, vLLM
-- Frameworks: FastAPI, Spring Boot, Gin, React, Next.js
-- Cloud: AWS, GCP, Docker, Kubernetes, Terraform
-- Data: PostgreSQL, Redis, Kafka, Elasticsearch
-
-Reach me at anasamin26@gmail.com or on [LinkedIn](https://www.linkedin.com/in/anas-amin).
+Say hi at [anasamin26@gmail.com](mailto:anasamin26@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/anas-amin).
