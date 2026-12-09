@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-label="Status. Uptime 4y 6m. Currently: making an MCP server a little less chatty. Updated Thu 10 Dec 2026.">
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .dim{fill:#6e7681;font-size:13px}
+    .k{fill:#7ee787;font-size:15px}
+    .v{fill:#c9d1d9;font-size:15px}
+    .bar{fill:#d2a8ff;font-size:15px;letter-spacing:-1px}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+    .type{animation:type 2.2s steps(40) backwards}
+    @keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+  </style>
+  <rect width="900" height="150" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="148" rx="14" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <g class="mono">
+    <text x="40" y="34" class="dim">status --live</text>
+    <circle cx="772" cy="29" r="4" fill="#7ee787" class="pulse"/>
+    <text x="784" y="34" class="dim">10 Dec 2026</text>
+    <text x="40" y="74"><tspan class="k">uptime</tspan><tspan x="160" class="v">4y 6m shipping code</tspan></text>
+    <text x="430" y="74" class="bar">█████████████░░░░░░░░░░░░░░░░░</text>
+    <text x="40" y="112" class="type"><tspan class="k">currently</tspan><tspan x="160" class="v">making an MCP server a little less chatty</tspan></text>
+  </g>
+</svg>
